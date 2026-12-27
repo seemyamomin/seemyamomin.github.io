@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A portfolio showcasing data analytics, Python, and AI projects.">
+  <title>Your Name | Tech Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">YN<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+        <h1>Hi, I'm <span class="gradient-text">Your Name.</span><br> I turn data into insight and ideas into AI-powered solutions.</h1>
+        <p class="hero-description">I'm a curious technologist interested in data analytics, Python, and artificial intelligence. Explore a selection of projects, experiments, and things I've built.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="social-links">
+          <!-- Replace the # values with your real profile URLs. -->
+          <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+          <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative data visualization illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="visual-card">
+          <div class="visual-card-top"><span></span><span></span><span></span><small>PROJECT_OVERVIEW.py</small></div>
+          <div class="code-lines">
+            <p><i>01</i> <b>import</b> pandas <b>as</b> pd</p>
+            <p><i>02</i> <b>import</b> insights</p>
+            <p class="blank"><i>03</i></p>
+            <p><i>04</i> data = pd.read_csv(<em>"data.csv"</em>)</p>
+            <p><i>05</i> results = analyze(data)</p>
+            <p><i>06</i> <strong>print</strong>(<em>"Make it meaningful."</em>)</p>
+          </div>
+          <div class="mini-chart"><span style="height:34%"></span><span style="height:55%"></span><span style="height:43%"></span><span style="height:76%"></span><span style="height:62%"></span><span style="height:92%"></span><span style="height:72%"></span></div>
+          <div class="visual-caption"><span class="status-dot"></span> Curious mind. Practical solutions.</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">I enjoy using technology to understand problems, uncover patterns, and build useful solutions.</p>
+        <div class="about-detail">
+          <p>I'm developing my skills across data analysis and AI. I use Python and tools like Google Colab to explore datasets, communicate findings, and experiment with ideas. I also enjoy building projects and documenting what I learn.</p>
+          <p>This portfolio is a growing collection of my work. Each project includes context, the tools I used, and a link to explore the code or notebook.</p>
+          <a class="text-link" href="#projects">Take a look at my projects <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Tools I work <span class="gradient-text">with.</span></h2><p class="section-intro">Add, remove, or rename skills to reflect what you actually know and use.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming & Data</h3><div class="tags"><span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span></div></article>
+          <article class="skill-card"><div class="skill-icon">▥</div><h3>Analytics & Visualization</h3><div class="tags"><span>Matplotlib</span><span>Seaborn</span><span>Power BI</span><span>Excel</span></div></article>
+          <article class="skill-card"><div class="skill-icon">✳</div><h3>AI & Machine Learning</h3><div class="tags"><span>Scikit-learn</span><span>Generative AI</span><span>Jupyter</span></div></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Tools & Workflow</h3><div class="tags"><span>Git</span><span>GitHub</span><span>Google Colab</span><span>VS Code</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects & <span class="gradient-text">experiments.</span></h2><p class="section-intro">A few examples are included as placeholders. Replace them with your real projects and links.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art art-data"><span class="art-label">DATA ANALYTICS</span><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-axis">DATA → INSIGHTS</div></div>
+          <div class="project-content"><div class="project-meta"><span>01 / ANALYSIS</span><span>Google Colab</span></div><h3>Exploratory Data Analysis</h3><p>Describe the dataset, the questions you investigated, and the most useful patterns or findings you discovered.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Visualization</span></div><div class="project-links"><a href="YOUR-COLAB-NOTEBOOK-URL" target="_blank" rel="noreferrer">View notebook ↗</a><a href="YOUR-GITHUB-REPO-URL" target="_blank" rel="noreferrer">Source code ↗</a></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-ai"><span class="art-label">ARTIFICIAL INTELLIGENCE</span><div class="ai-core">AI</div><div class="ai-ring ring-a"></div><div class="ai-ring ring-b"></div><div class="art-axis">IDEA → APPLICATION</div></div>
+          <div class="project-content"><div class="project-meta"><span>02 / AI PROJECT</span><span>GitHub</span></div><h3>Your AI Project Name</h3><p>Explain what your AI project does, who it helps, what approach you used, and what makes the result interesting.</p><div class="tags"><span>Python</span><span>AI</span><span>Machine Learning</span></div><div class="project-links"><a href="YOUR-GITHUB-REPO-URL" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></div>
+        </article>
+        <article class="project-card project-card-placeholder">
+          <div class="project-art art-more"><span>+</span><small>YOUR NEXT PROJECT</small></div>
+          <div class="project-content"><div class="project-meta"><span>03 / COMING SOON</span><span>In progress</span></div><h3>Another project</h3><p>Add another analysis, dashboard, application, or technical experiment here when you're ready.</p><div class="tags"><span>Your tools</span><span>Your skills</span></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container contact-panel">
+        <div><p class="eyebrow">04 / CONTACT</p><h2>Let's connect and<br><span class="gradient-text">build something.</span></h2><p class="section-intro">Interested in my work or have an opportunity to discuss? I'd be happy to hear from you.</p></div>
+        <div class="contact-links">
+          <a href="mailto:YOUR_EMAIL@example.com"><span>Email</span><b>YOUR_EMAIL@example.com ↗</b></a>
+          <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>Connect with me ↗</b></a>
+          <a href="https://github.com/YOUR-GITHUB-USERNAME" target="_blank" rel="noreferrer"><span>GitHub</span><b>Explore my repositories ↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#home">YN<span>.</span></a><p>Designed & built with curiosity. <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
