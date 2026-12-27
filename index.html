@@ -1,20 +1,25 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A portfolio showcasing data analytics, Python, and AI projects.">
-  <title>Seemya Momin | Tech Portfolio</title>
+  <meta name="description" content="Seemya Momin - Mathematics student and aspiring AI and Data Analytics professional. Explore projects in Python, machine learning, R, Tableau, Power BI, and data visualization.">
+  <title>Seemya Momin | AI & Data Analytics Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">YN<span>.</span></a>
+      <a class="brand" href="#home">SM<span>.</span></a>
+
       <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -25,95 +30,577 @@
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
     <section class="hero container" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
-        <h1>Hi, I'm <span class="gradient-text">Seemya Momin.</span><br> I turn data into insight and ideas into AI-powered solutions.</h1>
-        <p class="hero-description">I'm a curious technologist interested in data analytics, data science, Python, and artificial intelligence. Explore a selection of projects, experiments, and things I've built.</p>
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          MATHEMATICS • STATISTICS • DATA SCIENCE
+        </p>
+
+        <h1>
+          Hi, I'm <span class="gradient-text">Seemya Momin.</span><br>
+          Aspiring AI & Data Analytics Professional.
+        </h1>
+
+        <p class="hero-description">
+          I am a Mathematics student with a minor in Statistics and Data Science,
+          interested in transforming data into meaningful insights and building
+          analytical solutions that make an impact.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="#contact">Get in touch</a>
+          <a class="button button-primary" href="#projects">
+            Explore my work <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-secondary" href="#contact">
+            Get in touch
+          </a>
         </div>
+
         <div class="social-links">
-          <a href="https://github.com/seemyamomin" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/seemyamomin/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          <a href="mailto:seemyamomin.7@gmail.com">Email ↗</a>
+          <a href="https://github.com/seemyamomin" target="_blank" rel="noreferrer">
+            GitHub ↗
+          </a>
         </div>
       </div>
+
       <div class="hero-visual" aria-label="Decorative data visualization illustration">
-        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+
         <div class="visual-card">
-          <div class="visual-card-top"><span></span><span></span><span></span><small>PROJECT_OVERVIEW.py</small></div>
+          <div class="visual-card-top">
+            <span></span><span></span><span></span>
+            <small>DATA_ANALYSIS.py</small>
+          </div>
+
           <div class="code-lines">
             <p><i>01</i> <b>import</b> pandas <b>as</b> pd</p>
-            <p><i>02</i> <b>import</b> insights</p>
-            <p class="blank"><i>03</i></p>
-            <p><i>04</i> data = pd.read_csv(<em>"data.csv"</em>)</p>
-            <p><i>05</i> results = analyze(data)</p>
-            <p><i>06</i> <strong>print</strong>(<em>"Make it meaningful."</em>)</p>
+            <p><i>02</i> <b>import</b> numpy <b>as</b> np</p>
+            <p><i>03</i> <b>import</b> matplotlib.pyplot</p>
+            <p class="blank"><i>04</i></p>
+            <p><i>05</i> data = pd.read_csv(<em>"data.csv"</em>)</p>
+            <p><i>06</i> insights = analyze(data)</p>
+            <p><i>07</i> <strong>print</strong>(<em>"Turn data into impact."</em>)</p>
           </div>
-          <div class="mini-chart"><span style="height:34%"></span><span style="height:55%"></span><span style="height:43%"></span><span style="height:76%"></span><span style="height:62%"></span><span style="height:92%"></span><span style="height:72%"></span></div>
-          <div class="visual-caption"><span class="status-dot"></span> Curious mind. Practical solutions.</div>
+
+          <div class="mini-chart">
+            <span style="height:34%"></span>
+            <span style="height:55%"></span>
+            <span style="height:43%"></span>
+            <span style="height:76%"></span>
+            <span style="height:62%"></span>
+            <span style="height:92%"></span>
+            <span style="height:72%"></span>
+          </div>
+
+          <div class="visual-caption">
+            <span class="status-dot"></span>
+            Curious mind. Data-driven thinking.
+          </div>
         </div>
       </div>
-      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+
+      <a class="scroll-cue" href="#about">
+        SCROLL TO EXPLORE <span>↓</span>
+      </a>
     </section>
 
+
+    <!-- ABOUT SECTION -->
     <section class="section container" id="about">
-      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>A little about <span class="gradient-text">me.</span></h2>
+      </div>
+
       <div class="about-grid">
-        <p class="about-lead">I enjoy using technology to understand problems, uncover patterns, and build useful solutions.</p>
+        <p class="about-lead">
+          Mathematics, statistics, and data science, driven by curiosity
+          and a desire to make a meaningful impact.
+        </p>
+
         <div class="about-detail">
-          <p>I'm developing my skills across data analysis and AI. I use Python and tools like Google Colab and Jupyter Notebook to explore datasets, communicate findings, and experiment with ideas. I also enjoy building projects and documenting what I learn.</p>
-          <p>This portfolio is a growing collection of my work. Each project includes context, the tools I used, and a link to explore the code or notebook.</p>
-          <a class="text-link" href="#projects">Take a look at my projects <span>→</span></a>
+          <p>
+            I am pursuing a Bachelor's degree in Mathematics with a minor
+            in Statistics and Data Science. I am interested in building a
+            career in data science and analytics, where I can use data to
+            transform information and drive innovation.
+          </p>
+
+          <p>
+            I am particularly interested in opportunities within the
+            healthcare and education sectors, where my volunteer experiences
+            have given me a strong connection to the impact that data can have.
+          </p>
+
+          <p>
+            Through academic and independent projects, I have explored
+            statistical modeling, machine learning, data visualization,
+            business intelligence, and analytical storytelling using tools
+            such as Python, R, Tableau, Power BI, and Excel.
+          </p>
+
+          <p>
+            I am always looking to learn, grow, and work with people who
+            inspire me to improve.
+          </p>
+
+          <a class="text-link" href="#projects">
+            Explore my projects <span>→</span>
+          </a>
         </div>
       </div>
     </section>
 
+
+    <!-- SKILLS SECTION -->
     <section class="section section-alt" id="skills">
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">02 / TOOLKIT</p><h2>Tools I work <span class="gradient-text">with.</span></h2><p class="section-intro">Add, remove, or rename skills to reflect what you actually know and use.</p></div>
+        <div class="section-heading">
+          <p class="eyebrow">02 / TOOLKIT</p>
+          <h2>Tools I work <span class="gradient-text">with.</span></h2>
+          <p class="section-intro">
+            Technologies and tools I use across data analysis,
+            statistical computing, visualization, and machine learning.
+          </p>
+        </div>
+
         <div class="skills-grid">
-          <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming & Data</h3><div class="tags"><span>Python</span><span>SQL</span><span>Pandas</span><span>NumPy</span></div></article>
-          <article class="skill-card"><div class="skill-icon">▥</div><h3>Analytics & Visualization</h3><div class="tags"><span>Matplotlib</span><span>Seaborn</span><span>Power BI</span><span>Excel</span></div></article>
-          <article class="skill-card"><div class="skill-icon">✳</div><h3>AI & Machine Learning</h3><div class="tags"><span>Scikit-learn</span><span>Generative AI</span><span>Jupyter</span></div></article>
-          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Tools & Workflow</h3><div class="tags"><span>Git</span><span>GitHub</span><span>Google Colab</span><span>VS Code</span></div></article>
+
+          <article class="skill-card">
+            <div class="skill-icon">⌘</div>
+            <h3>Programming & Data</h3>
+            <div class="tags">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>R</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">▥</div>
+            <h3>Data Visualization</h3>
+            <div class="tags">
+              <span>Power BI</span>
+              <span>Tableau</span>
+              <span>MS Excel</span>
+              <span>Google Sheets</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">✳</div>
+            <h3>Statistical Analysis & AI</h3>
+            <div class="tags">
+              <span>Regression</span>
+              <span>Statistical Modeling</span>
+              <span>Machine Learning</span>
+              <span>Data Science</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon">⌁</div>
+            <h3>Tools & Workflow</h3>
+            <div class="tags">
+              <span>Google Colab</span>
+              <span>RStudio</span>
+              <span>R Markdown</span>
+              <span>GitHub</span>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
 
+
+    <!-- PROJECTS SECTION -->
     <section class="section container" id="projects">
-      <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects & <span class="gradient-text">experiments.</span></h2><p class="section-intro">A few examples are included as placeholders. Replace them with your real projects and links.</p></div>
+      <div class="section-heading">
+        <p class="eyebrow">03 / SELECTED WORK</p>
+        <h2>Projects & <span class="gradient-text">experience.</span></h2>
+        <p class="section-intro">
+          A collection of academic research, data analytics projects,
+          machine learning applications, and business intelligence work.
+        </p>
+      </div>
+
       <div class="project-grid">
+
+        <!-- PROJECT 1: AI4ALL -->
         <article class="project-card">
-          <div class="project-art art-data"><span class="art-label">DATA ANALYTICS</span><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="art-axis">DATA → INSIGHTS</div></div>
-          <div class="project-content"><div class="project-meta"><span>01 / ANALYSIS</span><span>Google Colab</span></div><h3>Exploratory Data Analysis</h3><p>Describe the dataset, the questions you investigated, and the most useful patterns or findings you discovered.</p><div class="tags"><span>Python</span><span>Pandas</span><span>Visualization</span></div><div class="project-links"><a href="YOUR-COLAB-NOTEBOOK-URL" target="_blank" rel="noreferrer">View notebook ↗</a><a href="YOUR-GITHUB-REPO-URL" target="_blank" rel="noreferrer">Source code ↗</a></div></div>
+          <div class="project-art art-ai">
+            <span class="art-label">ARTIFICIAL INTELLIGENCE</span>
+            <div class="ai-core">AI</div>
+            <div class="ai-ring ring-a"></div>
+            <div class="ai-ring ring-b"></div>
+            <div class="art-axis">RESEARCH → RETRIEVAL</div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>01 / AI & MACHINE LEARNING</span>
+              <span>AI4ALL Ignite</span>
+            </div>
+
+            <h3>AI-Powered Patent Research Tool</h3>
+
+            <p>
+              As an AI/ML Fellow in the AI4ALL Ignite Accelerator,
+              I helped build an AI-powered patent research tool that
+              retrieves semantically similar records from a dataset
+              of approximately 100,000 documents.
+            </p>
+
+            <p>
+              Benchmarked TF-IDF, BM25, LSA, and MiniLM using 10,000
+              citation-linked query patents and Recall@10 and AUC
+              metrics to evaluate retrieval relevance.
+            </p>
+
+            <p>
+              Developed a ranked, similarity-scored search interface.
+              The top two models achieved search latency of 26–29 ms.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>AI/ML</span>
+              <span>NLP</span>
+              <span>Information Retrieval</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/SadbhavKattel/PatentLens" target="_blank" rel="noreferrer">
+                View project on GitHub ↗
+              </a>
+            </div>
+          </div>
         </article>
+
+
+        <!-- PROJECT 2: CALCULUS III -->
         <article class="project-card">
-          <div class="project-art art-ai"><span class="art-label">ARTIFICIAL INTELLIGENCE</span><div class="ai-core">AI</div><div class="ai-ring ring-a"></div><div class="ai-ring ring-b"></div><div class="art-axis">IDEA → APPLICATION</div></div>
-          <div class="project-content"><div class="project-meta"><span>02 / AI PROJECT</span><span>GitHub</span></div><h3>Your AI Project Name</h3><p>Explain what your AI project does, who it helps, what approach you used, and what makes the result interesting.</p><div class="tags"><span>Python</span><span>AI</span><span>Machine Learning</span></div><div class="project-links"><a href="YOUR-GITHUB-REPO-URL" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></div>
+          <div class="project-art art-data">
+            <span class="art-label">APPLIED MATHEMATICS & DATA SCIENCE</span>
+            <div class="bars">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="art-axis">MATHEMATICAL MODELING</div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>02 / RESEARCH PROJECT</span>
+              <span>Nov – Dec 2025</span>
+            </div>
+
+            <h3>Multivariable Quadratic Regression: Body Fat Analysis</h3>
+
+            <p>
+              Calculus III Honors Data Science Applications project
+              at Austin Community College. Modeled relationships
+              between body fat percentage and biometric variables
+              using weight and abdomen measurements.
+            </p>
+
+            <p>
+              Developed a quadratic regression model using Python
+              and PolynomialFeatures. Applied partial derivatives
+              and the Hessian matrix to investigate model curvature
+              and extrema.
+            </p>
+
+            <p>
+              Created 3D scatterplot, regression surface, and
+              residual visualizations in Google Colab to explore
+              variable interactions and model performance.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>NumPy</span>
+              <span>Pandas</span>
+              <span>Regression</span>
+              <span>Calculus</span>
+              <span>Google Colab</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://colab.research.google.com/drive/1_jNLx3MUEkRR6VlFp7BpxgrwA8kqTeag?usp=sharing" target="_blank" rel="noreferrer">
+                View Colab notebook ↗
+              </a>
+            </div>
+          </div>
         </article>
-        <article class="project-card project-card-placeholder">
-          <div class="project-art art-more"><span>+</span><small>YOUR NEXT PROJECT</small></div>
-          <div class="project-content"><div class="project-meta"><span>03 / COMING SOON</span><span>In progress</span></div><h3>Another project</h3><p>Add another analysis, dashboard, application, or technical experiment here when you're ready.</p><div class="tags"><span>Your tools</span><span>Your skills</span></div></div>
+
+
+        <!-- PROJECT 3: TABLEAU MLB -->
+        <article class="project-card">
+          <div class="project-art art-data">
+            <span class="art-label">TABLEAU • SPORTS ANALYTICS</span>
+            <div class="bars">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="art-axis">MLB SALARIES • 2012–2018</div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>03 / DATA VISUALIZATION</span>
+              <span>Tableau</span>
+            </div>
+
+            <h3>MLB Salaries: 2012–2018</h3>
+
+            <p>
+              Created an interactive Tableau dashboard exploring
+              Major League Baseball team and player salaries from
+              2012 to 2018.
+            </p>
+
+            <p>
+              Used geographic maps, time-series visualizations,
+              and salary comparisons to explore differences in
+              team spending and average player salaries across
+              years, divisions, and positions.
+            </p>
+
+            <div class="tags">
+              <span>Tableau</span>
+              <span>Data Visualization</span>
+              <span>Sports Analytics</span>
+              <span>Dashboard Design</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://public.tableau.com/app/profile/seemya.momin/viz/MLBSalaries20122018_17384377710710/MLBSalaries20122018" target="_blank" rel="noreferrer">
+                Explore Tableau dashboard ↗
+              </a>
+            </div>
+          </div>
         </article>
+
+
+        <!-- PROJECT 4: POWER BI -->
+        <article class="project-card">
+          <div class="project-art art-ai">
+            <span class="art-label">BUSINESS INTELLIGENCE</span>
+            <div class="ai-core">BI</div>
+            <div class="ai-ring ring-a"></div>
+            <div class="ai-ring ring-b"></div>
+            <div class="art-axis">DATA → DECISIONS</div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>04 / BUSINESS ANALYTICS</span>
+              <span>Power BI</span>
+            </div>
+
+            <h3>Retail Sales & Profitability Analytics</h3>
+
+            <p>
+              Built a Power BI data model and executive reporting
+              experience using sales, returns, product, store,
+              customer, promotion, and date data.
+            </p>
+
+            <p>
+              Created DAX measures for revenue, gross profit,
+              margin, discounts, refunds, return rates, and
+              year-over-year performance. Reconciled dashboard
+              metrics against Python summaries.
+            </p>
+
+            <p>
+              Analyzed business performance and identified
+              discounting and product-return patterns, including
+              a Midwest margin decline and elevated returns
+              associated with one brand.
+            </p>
+
+            <div class="tags">
+              <span>Power BI</span>
+              <span>DAX</span>
+              <span>Data Modeling</span>
+              <span>Business Intelligence</span>
+            </div>
+
+            <div class="project-links">
+              <!-- Add a link to your Power BI report or presentation when available -->
+              <a href="PASTE_POWERBI_PROJECT_LINK" target="_blank" rel="noreferrer">
+                View Power BI project ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 5: R WATER QUALITY -->
+        <article class="project-card">
+          <div class="project-art art-data">
+            <span class="art-label">STATISTICS • ENVIRONMENTAL DATA</span>
+            <div class="bars">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="art-axis">AUSTIN WATER QUALITY</div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>05 / STATISTICAL RESEARCH</span>
+              <span>Aug – Dec 2026</span>
+            </div>
+
+            <h3>Austin Water Quality Analysis</h3>
+
+            <p>
+              Elements of Data Science project at UT Austin
+              examining water quality sampling data to assess
+              environmental conditions and recreational suitability.
+            </p>
+
+            <p>
+              Cleaned, wrangled, and analyzed datasets using R
+              and RStudio. Developed regression models to
+              investigate water quality trends and relationships
+              between environmental variables.
+            </p>
+
+            <p>
+              Documented statistical findings and analytical
+              methods using R Markdown to support reproducible
+              research reporting.
+            </p>
+
+            <div class="tags">
+              <span>R</span>
+              <span>RStudio</span>
+              <span>R Markdown</span>
+              <span>Regression</span>
+              <span>Statistics</span>
+            </div>
+
+            <div class="project-links">
+              <!-- Add your R project, report, or presentation link -->
+              <a href="PASTE_WATER_QUALITY_PROJECT_LINK" target="_blank" rel="noreferrer">
+                View research project ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- PROJECT 6: EXCEL AND GOOGLE SHEETS -->
+        <article class="project-card">
+          <div class="project-art art-ai">
+            <span class="art-label">DATA ANALYTICS MICRO-CREDENTIAL</span>
+            <div class="ai-core">DA</div>
+            <div class="ai-ring ring-a"></div>
+            <div class="ai-ring ring-b"></div>
+            <div class="art-axis">DATA → STORYTELLING</div>
+          </div>
+
+          <div class="project-content">
+            <div class="project-meta">
+              <span>06 / DATA ANALYTICS</span>
+              <span>March 2025</span>
+            </div>
+
+            <h3>Interactive Analytics Dashboards</h3>
+
+            <p>
+              As part of the ACC Data Analytics Micro-credential,
+              developed dashboards exploring school grades data
+              and cocoa companies and industry trends.
+            </p>
+
+            <p>
+              Applied data transformation and quality practices,
+              considered ethical data use, and created interactive
+              dashboards using pivot tables, slicers, and data
+              modeling for self exploration.
+            </p>
+
+            <p>
+              Used visualization and analytical storytelling
+              to communicate findings and support
+              stakeholder decision-making.
+            </p>
+
+            <div class="tags">
+              <span>Excel</span>
+              <span>Google Sheets</span>
+              <span>Tableau</span>
+              <span>Pivot Tables</span>
+              <span>Data Storytelling</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://docs.google.com/spreadsheets/d/1ikXwqp5Qgxajx23AKk05GLAsnz8Su3Ua/edit?usp=sharing&ouid=101996299465706445959&rtpof=true&sd=true" target="_blank" rel="noreferrer">
+                School grades dashboard ↗
+              </a>
+              <a href="https://docs.google.com/spreadsheets/d/1YUKSUlf6ISYQExy3RqwgouspVtb1IB1P/edit?usp=sharing&ouid=101996299465706445959&rtpof=true&sd=true" target="_blank" rel="noreferrer">
+                Cocoa trends dashboard ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
       </div>
     </section>
 
+
+    <!-- CONTACT SECTION -->
     <section class="section section-alt" id="contact">
       <div class="container contact-panel">
-        <div><p class="eyebrow">04 / CONTACT</p><h2>Let's connect and<br><span class="gradient-text">build something.</span></h2><p class="section-intro">Interested in my work or have an opportunity to discuss? I'd be happy to hear from you.</p></div>
-        <div class="contact-links">
-          <a href="mailto:seemyamomin.7@gmail.com"><span>Email</span><b>YOUR_EMAIL@example.com ↗</b></a>
-          <a href="https://www.linkedin.com/in/seemyamomin/" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>Connect with me ↗</b></a>
-          <a href="https://github.com/seemyamomin" target="_blank" rel="noreferrer"><span>GitHub</span><b>Explore my repositories ↗</b></a>
+
+        <div>
+          <p class="eyebrow">04 / CONTACT</p>
+
+          <h2>
+            Let's connect and<br>
+            <span class="gradient-text">build something.</span>
+          </h2>
+
+          <p class="section-intro">
+            I am always interested in connecting with people
+            working in data science, analytics, mathematics,
+            and technology. Feel free to explore my work
+            or connect with me.
+          </p>
         </div>
+
+        <div class="contact-links">
+          <a href="https://github.com/seemyamomin" target="_blank" rel="noreferrer">
+            <span>GitHub</span>
+            <b>Explore my repositories ↗</b>
+          </a>
+
+          <a href="#projects">
+            <span>Projects</span>
+            <b>Explore my work ↗</b>
+          </a>
+        </div>
+
       </div>
     </section>
+
   </main>
 
-  <footer class="footer container"><a class="brand" href="#home">YN<span>.</span></a><p>Designed & built with curiosity. <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+
+  <!-- FOOTER -->
+  <footer class="footer container">
+    <a class="brand" href="#home">SM<span>.</span></a>
+    <p>Designed & built with curiosity. <span id="year"></span></p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
